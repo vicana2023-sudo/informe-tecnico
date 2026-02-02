@@ -1,0 +1,95 @@
+REUNIÓN DE COORDINACIÓN - PROYECTO SISTEMA DE GESTIÓN DOCUMENTAL
+Fecha: 2 de febrero de 2026
+Hora: 10:00 AM
+Participantes: Juan Pérez (Jefe TI), María López (Analista), Carlos Ramírez (Desarrollador)
+
+═══════════════════════════════════════════════════════════════════
+
+AGENDA:
+1. Revisión del avance del proyecto
+2. Definición de próximos pasos
+3. Asignación de responsabilidades
+
+═══════════════════════════════════════════════════════════════════
+
+DESARROLLO:
+
+Juan Pérez: Buenos días a todos. Iniciamos la reunión para revisar el avance del proyecto del sistema de gestión documental. Este es un proyecto crítico para modernizar nuestros procesos administrativos.
+
+María López: Buenos días. Hemos avanzado un 60% en el análisis de requerimientos. Ya tenemos identificadas las funcionalidades principales: carga de documentos, búsqueda avanzada, control de versiones y firma digital. Sin embargo, falta definir la integración con el sistema ERP actual.
+
+Juan Pérez: Perfecto María. ¿Qué necesitas para completar esa parte?
+
+María López: Necesito acceso al sistema ERP y una reunión con el equipo de soporte para entender la API disponible. Estimamos que nos tomará dos semanas adicionales.
+
+Juan Pérez: De acuerdo, voy a coordinar esa reunión para esta semana. Carlos, ¿cómo va el desarrollo del módulo de carga de documentos?
+
+Carlos Ramírez: El módulo está funcional al 80%. Soporta múltiples formatos: PDF, Word, Excel, imágenes. El problema que encontramos es que los servidores actuales no tienen suficiente capacidad de almacenamiento para el volumen esperado. Necesitamos actualizar los servidores antes de desplegarlo en producción.
+
+Juan Pérez: Ese es un punto crítico. Voy a coordinar con el área de infraestructura esta misma semana para evaluar las opciones de upgrade. ¿Cuánto espacio necesitamos?
+
+Carlos Ramírez: Estimamos que necesitamos al menos 5 TB adicionales, considerando un crecimiento de 3 años.
+
+Juan Pérez: Entendido. María, ¿puedes presentar la propuesta de integración con el ERP para la próxima reunión?
+
+María López: Sí, la tendré lista para el viernes. Incluiré un diagrama de arquitectura y los endpoints necesarios.
+
+Juan Pérez: Excelente. También necesitamos pensar en la capacitación. Carlos, ¿el sistema tendrá manual de usuario?
+
+Carlos Ramírez: Sí, estamos documentando todo. Además, el sistema tiene ayuda contextual en cada pantalla.
+
+María López: Sugiero que coordinemos con el área de capacitación para organizar talleres antes del lanzamiento.
+
+Juan Pérez: Buena idea María. Voy a contactar a Recursos Humanos para planificar las sesiones de capacitación.
+
+═══════════════════════════════════════════════════════════════════
+
+ACUERDOS Y COMPROMISOS:
+
+1. Implementar el sistema completo antes del 15 de marzo de 2026
+   Responsable: Juan Pérez
+   Fecha compromiso: 15/03/2026
+
+2. Presentar propuesta de integración con ERP el viernes 7 de febrero
+   Responsable: María López
+   Fecha compromiso: 07/02/2026
+
+3. Coordinar actualización de servidores esta semana (mínimo 5TB)
+   Responsable: Juan Pérez
+   Fecha compromiso: 09/02/2026
+
+4. Organizar reunión con equipo de soporte ERP
+   Responsable: Juan Pérez
+   Fecha compromiso: 05/02/2026
+
+5. Finalizar documentación y manual de usuario
+   Responsable: Carlos Ramírez
+   Fecha compromiso: 28/02/2026
+
+6. Coordinar talleres de capacitación con RRHH
+   Responsable: Juan Pérez
+   Fecha compromiso: 01/03/2026
+
+═══════════════════════════════════════════════════════════════════
+
+TEMAS PENDIENTES:
+- Definir estrategia de backup y recuperación de datos
+- Evaluar necesidad de ambiente de pruebas adicional
+- Revisar políticas de seguridad y acceso
+
+═══════════════════════════════════════════════════════════════════
+
+PRÓXIMA REUNIÓN:
+Fecha: 9 de febrero de 2026
+Hora: 10:00 AM
+Lugar: Sala de reuniones TI
+
+FIN DE LA REUNIÓN: 11:15 AM
+
+═══════════════════════════════════════════════════════════════════
+
+OBSERVACIONES:
+- La reunión fue productiva
+- Todos los participantes mostraron compromiso con el proyecto
+- Se identificaron riesgos técnicos que requieren atención inmediata
+- El proyecto va según lo planificado

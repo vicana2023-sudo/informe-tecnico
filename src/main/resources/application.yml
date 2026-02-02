@@ -1,0 +1,45 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+spring:
+  application:
+    name: informe-tecnico
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 50MB
+      max-request-size: 100MB
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+    deserialization:
+      fail-on-unknown-properties: false
+
+# Firebase Configuration
+firebase:
+  service-account-path: ${FIREBASE_SERVICE_ACCOUNT_PATH:classpath:firebase-service-account.json}
+  database-url: ${FIREBASE_DATABASE_URL:https://informe-tecnico-default-rtdb.firebaseio.com}
+  collection:
+    reuniones: reuniones
+
+# Ollama Configuration
+ollama:
+  base-url: ${OLLAMA_BASE_URL:http://localhost:11434}
+  model: ${OLLAMA_MODEL:llama3.2}
+  timeout: 300000 # 5 minutos
+  endpoints:
+    generate: /api/generate
+    chat: /api/chat
+  temperature: 0.3
+  max-tokens: 4096
+
+# Logging
+logging:
+  level:
+    root: INFO
+    pe.gob.mincetur: DEBUG
+    com.google.firebase: WARN
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"

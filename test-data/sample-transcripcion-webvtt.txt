@@ -1,0 +1,74 @@
+WEBVTT
+
+550e8400-e29b-41d4-a716-446655440000-0
+00:00:00.120 --> 00:00:05.350
+Buenos días a todos. Hoy vamos a revisar el avance del proyecto de modernización tecnológica.
+
+550e8400-e29b-41d4-a716-446655440000-1
+00:00:05.350 --> 00:00:10.642
+Juan Pérez: Según el cronograma, deberíamos haber completado el 60% de la implementación.
+
+550e8400-e29b-41d4-a716-446655440000-2
+00:00:10.642 --> 00:00:15.010
+María García: Confirmo que hemos alcanzado ese porcentaje. El sistema está respondiendo bien.
+
+550e8400-e29b-41d4-a716-446655440000-3
+00:00:15.010 --> 00:00:20.066
+Pedro López: Tenemos un problema con la integración de Firebase. Necesitamos más tiempo.
+
+550e8400-e29b-41d4-a716-446655440000-4
+00:00:20.066 --> 00:00:25.564
+ACUERDO: Se aprueba una extensión de 2 semanas para resolver los problemas de integración.
+
+550e8400-e29b-41d4-a716-446655440000-5
+00:00:25.564 --> 00:00:30.720
+Carlos Ramos: Me comprometo a entregar el documento técnico el 15 de febrero de 2026.
+
+550e8400-e29b-41d4-a716-446655440000-6
+00:00:30.720 --> 00:00:35.120
+Ana Torres: Necesitamos presupuesto adicional de S/ 50,000 para licencias de software.
+
+550e8400-e29b-41d4-a716-446655440000-7
+00:00:35.120 --> 00:00:40.963
+ACUERDO: Se aprueba el presupuesto adicional de S/ 50,000 para licencias.
+
+550e8400-e29b-41d4-a716-446655440000-8
+00:00:40.963 --> 00:00:46.909
+Luis Fernández: ¿Cuándo tendremos la capacitación para el equipo técnico?
+
+550e8400-e29b-41d4-a716-446655440000-9
+00:00:46.909 --> 00:00:52.884
+María García: La capacitación está programada para el 20 de febrero. Todos deben asistir.
+
+550e8400-e29b-41d4-a716-446655440000-10
+00:00:52.884 --> 00:00:58.450
+COMPROMISO: María García coordinará con Recursos Humanos para la capacitación del 20 de febrero.
+
+550e8400-e29b-41d4-a716-446655440000-11
+00:00:58.450 --> 00:01:03.200
+Roberto Silva: Propongo implementar pruebas de integración continua para evitar estos problemas.
+
+550e8400-e29b-41d4-a716-446655440000-12
+00:01:03.200 --> 00:01:08.350
+ACUERDO: Se implementará CI/CD con Jenkins para automatizar pruebas de integración.
+
+550e8400-e29b-41d4-a716-446655440000-13
+00:01:08.350 --> 00:01:13.500
+Ana Torres: También necesitamos actualizar la documentación del API Rest.
+
+550e8400-e29b-41d4-a716-446655440000-14
+00:01:13.500 --> 00:01:18.650
+COMPROMISO: Roberto Silva actualizará la documentación del API antes del 10 de febrero.
+
+550e8400-e29b-41d4-a716-446655440000-15
+00:01:18.650 --> 00:01:23.800
+Juan Pérez: Para concluir, ¿cuándo es la próxima reunión de seguimiento?
+
+550e8400-e29b-41d4-a716-446655440000-16
+00:01:23.800 --> 00:01:28.950
+María García: La próxima reunión será el viernes 7 de febrero a las 10:00 AM.
+
+550e8400-e29b-41d4-a716-446655440000-17
+00:01:28.950 --> 00:01:33.100
+Muchas gracias a todos por su participación. Nos vemos en la próxima reunión.
+
